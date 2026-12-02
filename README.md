@@ -33,12 +33,12 @@ C 전처리와 보드 출력을 Host 기준값과 비교하는 프로토타입�
 
 [Research][fastreflex-research] · [E84 Deployment][fastreflex-deployment] · [Pipeline][fastreflex-pipeline]
 
-### edge-asr · ARM64 음성인식 최적화
+### edge-asr · 한국어 실시간 자막
 
-Qwen3-ASR-0.6B를 Raspberry Pi 5의 ARM64 CPU에서 실행하며 한국어 정확도·처리 완료율과 지연·연산 비용을 함께 분석합니다.
-WAV 연속 입력과 USB 마이크로 부분·확정 자막을 확인하고, VAD·재전사 주기·KV 캐시 재사용을 비교하며 최적화하고 있습니다.
+Raspberry Pi 5의 ARM64 CPU에서 음성을 처리해 발화 중에는 부분 자막을 갱신하고, 발화가 끝나면 자막을 확정합니다.
+현재 INT8로 양자화한 Zipformer로 스트리밍 추론을 수행하며 문자 오류율·자막 지연·CPU 사용량을 측정합니다.
 
-[Repository][edge-asr] · [최적화 과정][edge-asr-history]
+[Repository][edge-asr] · [모델 비교][edge-asr-comparison]
 
 ## Experience
 
@@ -84,6 +84,6 @@ Control은 Team K.A.I. 공동 작업 이력을 보존한 개인 공개 사본이
 [fastreflex-deployment]: https://github.com/shinjuyeop/Infineon_FastReflex_E84
 [fastreflex-pipeline]: https://github.com/shinjuyeop/Infineon_FastReflex_E84/blob/main/docs/deployment_pipeline.md
 [edge-asr]: https://github.com/shinjuyeop/edge-asr
-[edge-asr-history]: https://github.com/shinjuyeop/edge-asr/blob/main/docs/research/optimization_history.md
+[edge-asr-comparison]: https://github.com/shinjuyeop/edge-asr/blob/main/results/summaries/asr-rp5-model-comparison-20261127.md
 [ohnochoo]: https://github.com/shinjuyeop/ohnochoo
 [whomadethis]: https://github.com/shinjuyeop/whomadethis
